@@ -1,6 +1,6 @@
 ## Hi there 👋 , Mi name is Edgar Vicente Castillo
 
-- 🔭 I’m currently working on my computer company
+- 🔭 I’m currently working on PROMARK company.
 
 
 <!--
